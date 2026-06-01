@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1e293b;
+    padding:15px 30px;
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#38bdf8;
+}
+
+/* Hamburger Menu */
+.menu-icon{
+    display:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+#menu-toggle{
+    display:none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px){
+
+    .menu-icon{
+        display:block;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background:#1e293b;
+        flex-direction:column;
+        text-align:center;
+        display:none;
+    }
+
+    .nav-links li{
+        margin:15px 0;
+    }
+
+    #menu-toggle:checked ~ .nav-links{
+        display:flex;
+    }
+}
